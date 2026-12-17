@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/bubbleHead"
+        android:layout_width="54dp"
+        android:layout_height="54dp"
+        android:background="#CC2563EB"
+        android:elevation="8dp"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvBubbleStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="AUTO"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvBubbleSub"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="BẬT"
+            android:textColor="#86EFAC"
+            android:textSize="10sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/controlMenu"
+        android:layout_width="215dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:background="#E61E293B"
+        android:orientation="vertical"
+        android:padding="10dp"
+        android:visibility="gone">
+
+        <Button
+            android:id="@+id/btnToggleAuto"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:backgroundTint="#059669"
+            android:text="Tạm dừng Auto-Dịch"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnScanNow"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginTop="4dp"
+            android:backgroundTint="#0284C7"
+            android:text="Dịch ngay 1 lần"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnToggleSubtitleBox"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginTop="4dp"
+            android:backgroundTint="#475569"
+            android:text="Ẩn/Hiện khung phụ đề"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnCloseMenu"
+            android:layout_width="match_parent"
+            android:layout_height="36dp"
+            android:layout_marginTop="4dp"
+            android:backgroundTint="#334155"
+            android:text="Thu gọn"
+            android:textColor="#CBD5E1"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+</LinearLayout>
